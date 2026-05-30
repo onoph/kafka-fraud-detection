@@ -1,0 +1,10 @@
+com/fraud/detection/avro/Customer.class
+com/fraud/detection/avro/Severity.class
+com/fraud/detection/avro/Transaction$Builder.class
+com/fraud/detection/avro/RiskProfile.class
+com/fraud/detection/avro/MerchantCategory.class
+com/fraud/detection/avro/FraudAlert$Builder.class
+com/fraud/detection/avro/Customer$Builder.class
+com/fraud/detection/avro/RuleTriggered.class
+com/fraud/detection/avro/Transaction.class
+com/fraud/detection/avro/FraudAlert.class

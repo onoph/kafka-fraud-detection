@@ -1,0 +1,24 @@
+{
+  "type": "record",
+  "name": "Transaction",
+  "namespace": "com.fraud.detection.avro",
+  "fields": [
+    {"name": "transactionId",     "type": "string"},
+    {"name": "customerId",        "type": "string"},
+    {"name": "amount",            "type": "double"},
+    {"name": "currency",          "type": "string"},
+    {"name": "country",           "type": "string"},
+    {
+      "name": "merchantCategory",
+      "type": {
+        "type": "enum",
+        "name": "MerchantCategory",
+        "symbols": ["GROCERY", "RESTAURANT", "ONLINE", "TRAVEL", "ATM", "OTHER"]
+      }
+    },
+    {
+      "name": "timestamp",
+      "type": {"type": "long", "logicalType": "timestamp-millis"}
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "record",
+  "name": "Customer",
+  "namespace": "com.fraud.detection.avro",
+  "fields": [
+    {"name": "customerId",        "type": "string"},
+    {"name": "firstName",         "type": "string"},
+    {"name": "lastName",          "type": "string"},
+    {"name": "country",           "type": "string"},
+    {
+      "name": "riskProfile",
+      "type": {
+        "type": "enum",
+        "name": "RiskProfile",
+        "symbols": ["LOW", "MEDIUM", "HIGH"]
+      }
+    },
+    {"name": "avgMonthlyAmount",  "type": "double"},
+    {
+      "name": "createdAt",
+      "type": {"type": "long", "logicalType": "timestamp-millis"}
+    }
+  ]
+}
